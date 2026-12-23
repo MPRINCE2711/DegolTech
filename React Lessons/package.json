@@ -1,0 +1,25 @@
+{
+  "name": "react-lessons-runner",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "DAY=1 vite",
+    "day1": "DAY=1 vite",
+    "day2": "DAY=2 vite",
+    "day3": "DAY=3 vite",
+    "day4": "DAY=4 vite",
+    "day5": "DAY=5 vite",
+    "day6": "DAY=6 vite",
+    "day7": "DAY=7 vite"
+  },
+  "dependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.5.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
